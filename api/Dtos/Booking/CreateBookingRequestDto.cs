@@ -1,0 +1,17 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using api.Models;
+
+namespace api.Dtos.Booking
+{
+    public class CreateBookingRequestDto
+    {
+        public BookingType Type { get; set; }
+        public string Title { get; set; } = string.Empty;
+        public DateOnly StartDate { get; set; }
+        public DateOnly EndDate { get; set; }
+        public decimal Price { get; set; }
+    }
+}
